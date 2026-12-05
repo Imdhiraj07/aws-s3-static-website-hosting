@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>404 | Page Not Found</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1220;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 650px;
+    width: 100%;
+    text-align: center;
+    background: #111c30;
+    padding: 55px 30px;
+    border-radius: 18px;
+    border: 1px solid #293b55;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.4);
+}
+
+.logo {
+    color: #ff9900;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+}
+
+.error {
+    font-size: 100px;
+    font-weight: bold;
+    color: #ff9900;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 29px;
+    margin: 15px 0;
+}
+
+p {
+    color: #b8c5d8;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff9900;
+    color: #111827;
+    padding: 13px 28px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ffb84d;
+    transform: translateY(-3px);
+}
+
+.footer {
+    margin-top: 35px;
+    font-size: 12px;
+    color: #77869d;
+}
+
+@media(max-width:480px) {
+    .error {
+        font-size: 75px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">AWS CLOUD PROJECT</div>
+
+    <div class="error">404</div>
+
+    <h1>Oops! Page Not Found</h1>
+
+    <p>
+        The page you are looking for might have been removed,
+        had its name changed, or is temporarily unavailable.
+        Don't worry, let's get you back to the homepage.
+    </p>
+
+    <a href="index.html" class="btn">← Back to Home</a>
+
+    <div class="footer">
+        <p>Powered by Amazon S3</p>
+        © 2026 Dhiraj Kumar | Cloud Engineering Project
+    </div>
+
+</div>
+
+</body>
+</html>
